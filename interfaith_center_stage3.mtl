@@ -1,0 +1,18 @@
+newmtl wall
+Kd 0.92 0.92 0.92
+
+newmtl floor
+Kd 0.82 0.78 0.7
+
+newmtl roof
+Kd 0.55 0.55 0.55
+
+newmtl glass
+Kd 0.6 0.75 0.85
+
+newmtl wood
+Kd 0.6 0.42 0.25
+
+newmtl green
+Kd 0.4 0.6 0.4
+
